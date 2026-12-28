@@ -1,0 +1,64 @@
+PANDORA TRINITY · 1.5.4e · R15
+DESCENDANT (MEXICO)
+EFFECTIVE · DECEMBER 2026
+
+IVY USAGE POLICY · DIY, COMMERCIAL USE, AND BRAND
+
+PURPOSE
+IVY is intended to be an accessible ecosystem: people should be able to build, study, modify, and use compatible hardware without a mandatory monetary toll, while Descendant preserves a clear distinction between community hardware and official products.
+
+1. PERSONAL AND DIY USE
+You may build and use IVY-compatible modules for personal, educational, experimental, and development purposes, subject to the licenses accompanying each file, software component, system image, or document.
+
+2. COMMERCIAL USE WITHOUT AUTOMATIC ROYALTIES
+Under this policy, Descendant permits third parties to manufacture and sell hardware based on IVY designs, documentation, or software that Descendant has expressly made available for that purpose. No royalty or fee is automatically required merely because such compatible hardware is sold.
+
+This permission is non-exclusive and conditioned on compliance with this policy and any specific license applicable to the files used.
+
+3. THIRD PARTIES MUST USE THEIR OWN BRAND
+A third-party commercial product must be sold under the manufacturer/seller's own product name and brand. It may truthfully describe IVY/Pandora Trinity compatibility, but it must not use “IVY” as its primary product brand in a way that would reasonably imply the product was manufactured by Descendant.
+
+Generally acceptable examples:
+- “FoxTrack Eye Module — IVY-compatible”
+- “Based on the IVY project by Descendant”
+- “Designed for use with Pandora Trinity”
+- “Unofficial/community-built IVY-compatible hardware”
+
+4. RESERVED DESIGNATIONS
+Without written authorization from Descendant, a third party may not represent its product as:
+- IVY Official / Official IVY
+- IVY Certified
+- Descendant Certified
+- Authorized IVY Partner
+- manufactured, certified, approved, endorsed, or warranted by Descendant
+- any reasonably equivalent designation or presentation likely to cause confusion.
+
+5. COMMERCIAL ATTRIBUTION
+When a commercial product uses official IVY system software/firmware, IVY reference documentation, or IVY designs supplied by Descendant, it must provide reasonably visible attribution on the product page, documentation, packaging, or equivalent material:
+
+“Based on the IVY project by Descendant. Designed for use with Pandora Trinity.”
+
+A faithful translation may be used. The attribution does not need to become the dominant element of the packaging or replace the manufacturer's own identity.
+
+6. PANDORA TRINITY DISTRIBUTION
+Sellers should direct users to an official Pandora Trinity distribution. Unless separately authorized, they must not repackage, rename, or distribute a modified Pandora Trinity build as their own application or as an official Descendant build.
+
+7. TRADEMARKS, LOGOS, AND CHARACTERS
+This policy does NOT grant commercial rights to Pandora Trinity, IVY, Descendant, their logos, the IVY or Pandora Fox character/mascot, artwork, visual identity, packaging, or other distinctive brand assets. Descriptive use of names to indicate compatibility must be reasonable, truthful, and non-confusing.
+
+8. OFFICIAL HARDWARE AND FUTURE CERTIFICATION
+“IVY Official” is reserved for hardware manufactured by Descendant or manufactured/distributed under written authorization from Descendant. Descendant may later create programs such as IVY Certified or Authorized IVY Partner with technical validation, support, expanded brand permissions, or other benefits under separate agreements.
+
+9. SEPARATE COMMERCIAL AGREEMENTS
+Descendant may offer trademark licenses, manufacturing agreements, certification, collaborations, distribution, or support under different terms. This policy does not require Descendant to offer the same conditions in special commercial arrangements.
+
+10. MANUFACTURER SAFETY RESPONSIBILITY
+Commercial permission is not a safety certification. Each third-party manufacturer/seller is responsible for its product, including component selection, electrical design, infrared optical emitters, current limiting, battery/power systems, thermal behavior, assembly, quality control, regulatory compliance, warranty, and support.
+
+11. IMPROVEMENTS AND SOURCE CODE
+This policy is not, by itself, an open-source license for proprietary IVY software, system scripts, or hardware. Files that Descendant publishes as open source/open hardware must identify their specific license. If terms conflict, the file-specific license governs copying, modification, and redistribution of that file. This policy continues to govern brand use and claims of official/certified status to the extent legally applicable.
+
+Making a download available through Microsoft Store or GitHub does not itself license proprietary source code, characters, trademarks, or manufacturing files.
+
+12. BREACH
+Permission under this policy may terminate for a party that materially breaches these conditions and fails to cure the breach after reasonable notice where required by law. Rights independently granted by third-party licenses are not removed by this policy.

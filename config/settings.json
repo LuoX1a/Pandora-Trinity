@@ -1,0 +1,22 @@
+{
+    "application": {
+        "version": "1.5.4e"
+    },
+    "logging": {
+        "level": "INFO"
+    },
+    "preview": {
+        "connect_timeout": 3.0,
+        "read_timeout": 5.0
+    },
+    "devices": {
+        "stale_after_seconds": 15.0
+    },
+    "mouth": {
+        "enabled": true,
+        "roi": null,
+        "provider": "XVERSEVRFaceTracking",
+        "blendspace": "continuous_v3",
+        "debug_view": false
+    }
+}

@@ -1,0 +1,35 @@
+PANDORA TRINITY · 1.5.4e · R15
+DESCENDANT (MÉXICO)
+VIGENCIA · DICIEMBRE DE 2026
+
+TÉRMINOS Y CONDICIONES DE USO
+
+1. OBJETO
+Estos términos se aplican a Pandora Trinity, su calibración ocular en el Observatorio y los recursos originales de Descendant suministrados con esta edición. Cada componente de terceros conserva su propia licencia.
+
+2. USO PERMITIDO
+Puedes utilizar Pandora Trinity para tracking, creación de contenido, entretenimiento, investigación, desarrollo, demostraciones y actividades comerciales legítimas. El uso comercial de la aplicación no convierte automáticamente a un producto de terceros en producto oficial o certificado por Descendant.
+
+3. INTEROPERABILIDAD Y HARDWARE COMPATIBLE
+Descendant busca permitir un ecosistema donde puedan existir módulos oficiales, proyectos DIY y hardware de terceros compatible. “Compatible con IVY” describe interoperabilidad. No significa “IVY oficial”, certificación, aprobación, garantía ni relación comercial con Descendant.
+
+4. CONEXIÓN Y RESULTADOS
+Esta edición recibe imágenes desde equipos compatibles. El visor, los mandos, las cámaras, el entorno OpenXR y los servicios de terceros tienen requisitos propios. La calibración se ajusta al montaje y al usuario. Las estimaciones pueden perder precisión con reflejos, oclusiones o cambios de posición. Esta edición R15 no instala firmware desde la aplicación de escritorio.
+
+5. HARDWARE NO OFICIAL
+Quien fabrique o venda hardware no oficial asume la responsabilidad de diseño, componentes, montaje, pruebas, calidad, soporte, garantías, seguridad eléctrica/térmica/óptica y cumplimiento aplicable a su propio producto. Descendant no se convierte en fabricante o certificador de dicho hardware por proporcionar Pandora Trinity, documentación o sistema operativo compatible.
+
+6. USO DE MARCA
+El uso descriptivo de “compatible con IVY” o “diseñado para Pandora Trinity” puede permitirse conforme a la Política de Uso IVY. No se permite generar confusión sobre origen, patrocinio o certificación. Los sellos y denominaciones de producto oficial/certificado quedan reservados.
+
+7. ACTIVIDAD COMERCIAL Y ATRIBUCIÓN
+El uso comercial de diseños, sistema operativo o documentación IVY autorizados bajo la Política de Uso IVY no requiere regalías automáticas. Cuando una oferta comercial dependa del proyecto IVY de Descendant, debe conservar una atribución razonable y remitir a una distribución oficial de Pandora Trinity. Los detalles se establecen en la Política de Uso IVY.
+
+8. TERCEROS
+VRChat y otros productos/servicios de terceros mantienen sus propias condiciones. La compatibilidad con ellos no implica afiliación, patrocinio o garantía por sus respectivos titulares.
+
+9. DISPONIBILIDAD Y CAMBIOS
+Pandora Trinity puede evolucionar. Descendant puede corregir errores, cambiar funciones o retirar funciones experimentales. Cuando una actualización requiera cambios jurídicos materiales, se presentará una nueva versión de los términos cuando corresponda.
+
+10. RESPONSABILIDAD Y LEY APLICABLE
+Cada parte conserva las responsabilidades que le correspondan conforme a la legislación aplicable. Ninguna cláusula pretende excluir responsabilidad o derechos que legalmente no puedan excluirse. Estos términos se rigen e interpretan conforme a las leyes aplicables de los Estados Unidos Mexicanos (México), sometiéndose cualquier controversia a los tribunales competentes en México, sin perjuicio de los derechos y fueros irrenunciables que correspondan al consumidor conforme a la legislación imperativa de su lugar de residencia.

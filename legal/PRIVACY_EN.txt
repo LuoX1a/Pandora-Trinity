@@ -1,0 +1,29 @@
+PANDORA TRINITY · 1.5.4e · R15
+DESCENDANT (MEXICO)
+EFFECTIVE · DECEMBER 2026
+
+PRIVACY NOTICE · PANDORA TRINITY
+
+1. CONTROLLER AND LOCAL PROCESSING
+Pandora Trinity is developed and published by Descendant from Mexico (United Mexican States). Ordinary eye and facial tracking runs entirely locally on your Windows computer: Pandora Trinity does not transmit camera video, ocular/facial biometric profiles, or telemetry to external publisher servers to operate.
+
+2. CAMERAS AND LOCAL NETWORK
+Pandora discovers compatible modules on your local network and receives eye and mouth video to estimate gaze, eyelid opening, and facial expressions. It locally processes LAN IP addresses, module identifiers, orientation, and camera parameters. MJPEG streams travel over unencrypted local HTTP to minimize latency and heat on the module. Always use a trusted private home network and never expose module ports to the Internet.
+When configuring certain compatible IVY modules over USB, the app sends the Wi-Fi credentials you enter directly to the module solely to connect it to your local network. In Trinity mode with Pandora OS, normal discovery does not require entering Wi-Fi passwords in the desktop application.
+
+3. CALIBRATION AND PROFILES
+The VR Observatory exchanges eye measurements, timestamps, OpenXR headset poses, target positions, and controller inputs with Pandora Trinity exclusively inside your PC over authenticated local loopback to calibrate and verify tracking. Camera-to-eye assignments, openness references, detection settings, and gaze profiles are stored locally on your machine to personalize operation.
+
+4. VRCHAT AND OTHER RECEIVERS
+Sending live tracking to VRChat via local OSC starts disabled by default in R15. You can enable or stop it at any time in Settings. In Trinity mode, eye output additionally requires enabling the profile switch with a valid calibration. Avatar parameter discovery reads local VRChat OSC configuration or local OSC responses on your machine to save a local per-avatar mapping.
+Simulation includes a separate switch for sending synthetic test data. The Expression Studio publisher (PEP) has its own configurable destination and must be manually enabled in each session. Connected external applications handle any received data under their own policies. Disabling permission in Pandora immediately stops future transmission.
+
+5. DIAGNOSTICS AND EXPORTS
+The application can record technical activity and error logs locally. If you use the Diagnostic Panel to manually mark an issue (F8), you may choose to attach a single snapshot of eyes, mouth, crops, and masks; this opt-in applies strictly to one manual marker and automatically resets afterward. Automatic error handlers never capture photos. Exporting a diagnostic ZIP or recording CSV/JSONL in Expression Studio saves files solely to your local disk and never transmits them to Descendant. Always inspect exports before sharing any file with third parties or support.
+
+6. RETENTION AND USER CONTROL
+Your settings, backups, profiles, and rotating logs remain on your computer under your control. Desktop data is typically stored in %LOCALAPPDATA%\Pandora, local Observatory traces in %LOCALAPPDATA%\PandorasWave\observatorio, and diagnostic ZIP archives in Documents\PandoraDiagnostics under your user folder.
+With system tray mode active, closing the main window may keep background tracking running; select Quit from the tray icon to completely stop cameras and OSC. With the application closed, you may inspect or delete your local profile, log, and export folders at any time.
+
+7. PRIVACY RIGHTS (ARCO), CONTACT, AND UPDATES
+In accordance with Mexico's Federal Law on Protection of Personal Data Held by Private Parties (LFPDPPP) and other applicable privacy laws, in the exceptional event that you voluntarily submit diagnostic archives or inquiries to support, Descendant uses them solely to diagnose and resolve your request and deletes them once resolved or upon your request. You may exercise applicable rights of Access, Rectification, Cancellation, and Objection (ARCO), withdraw consent, or check updates to this notice through the official contact channels published on the official Pandora Trinity GitHub repository.

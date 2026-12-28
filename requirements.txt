@@ -1,0 +1,2 @@
+-r requirements-trinity-runtime.txt
+-r requirements-trinity-gpu.txt

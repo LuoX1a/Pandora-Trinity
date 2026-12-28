@@ -1,0 +1,40 @@
+PANDORA TRINITY · 1.5.4e · R15
+DESCENDANT (MÉXICO)
+VIGENCIA · DICIEMBRE DE 2026
+
+SEGURIDAD DE HARDWARE IVY DIY Y DE TERCEROS
+
+IMPORTANTE
+Que una cámara se conecte o que el seguimiento funcione no certifica la seguridad del montaje. Esta edición de escritorio no modifica el firmware, la alimentación ni los emisores infrarrojos.
+
+1. RESPONSABILIDAD DEL CONSTRUCTOR/FABRICANTE
+La persona o empresa que ensambla, modifica o vende hardware IVY-compatible es responsable de evaluar y controlar la seguridad eléctrica, térmica, mecánica y óptica de su implementación, además de cualquier obligación normativa, etiquetado, garantía o prueba aplicable.
+
+2. EMISORES INFRARROJOS
+La radiación infrarroja (por ejemplo, en torno a 850 nm o 940 nm) es total o mayoritariamente invisible al ojo humano. La ausencia de luz visible intensa, molestia o sensación de calor no demuestra que una exposición ocular cercana y prolongada sea segura.
+
+Utiliza emisores IR documentados y trazables, con hoja de datos del fabricante y parámetros conocidos. Evita LEDs de procedencia incierta o componentes cuyo emisor, longitud de onda o potencia radiante no puedan verificarse.
+
+3. LIMITACIÓN DE CORRIENTE Y ALIMENTACIÓN
+La corriente de los emisores debe estar limitada físicamente mediante un diseño apropiado para el LED y la fuente utilizados. Incluso en módulos comerciales de cámara USB con LEDs IR integrados, el valor de la resistencia limitadora puede variar entre proveedores o lotes: verifica siempre con multímetro y hoja de datos la resistencia real, tensión, corriente directa y especificaciones del componente antes del montaje.
+
+4. ÓPTICA, POSICIÓN Y DISTANCIA
+La cantidad de LEDs, longitud de onda, corriente, ciclo de trabajo, ángulo óptico, difusor, orientación, distancia al ojo y geometría mecánica pueden cambiar materialmente la irradiancia recibida por la córnea y la retina. Cambiar cualquiera de estos elementos requiere una nueva evaluación de seguridad fotobiológica (p. ej. conforme a criterios IEC 62471) por quien realiza la construcción o modificación.
+
+5. CÁMARA Y DISEÑO DE REFERENCIA
+El montaje de referencia IVY MKIV utiliza cámaras USB UVC basadas en el sensor GC0308 junto con iluminación infrarroja cercana a 850 nm, sin declarar un valor universal de resistencia debido a las variaciones entre módulos comerciales. Una cámara o lote distinto puede requerir ajustes ópticos que nunca deben resolverse aumentando potencia IR de forma improvisada.
+
+6. PRUEBAS Y USO CERCA DE LOS OJOS
+No utilices un prototipo cerca de tus ojos ni de los ojos de otra persona hasta haber verificado su limitación eléctrica, aislamiento, temperatura y seguridad óptica. Los productos destinados a terceros requieren un nivel de revisión, control de calidad y documentación mayor que un prototipo personal.
+
+7. TEMPERATURA, BATERÍA Y CABLEADO
+Verifica polaridad, aislamiento, conexiones, disipación pasiva del procesador (obligatoria en la Walnut Pi), carga/protección de batería, temperatura de componentes y resistencia mecánica. Un software funcional no detecta necesariamente un error de cableado, un LED operando fuera de especificación o una batería instalada de forma insegura.
+
+8. HARDWARE OFICIAL VS. DIY
+Descendant sólo puede responsabilizarse de las especificaciones, controles y garantías que expresamente ofrezca para hardware que fabrique, venda o certifique. El uso de Pandora Trinity o de Pandora OS no transforma un dispositivo DIY o de terceros en hardware oficial o certificado.
+
+9. CAMBIOS AL DISEÑO
+Si modificas LEDs IR, longitud de onda, corriente, resistencias, cantidad de emisores, driver, cámara, lente, difusor, posición, distancia de operación, disipador, batería o alimentación, asume que cualquier evaluación anterior ya no es suficiente hasta verificar el nuevo diseño.
+
+10. DERECHOS Y RESPONSABILIDADES LEGALES
+Nada de este aviso excluye derechos del consumidor o responsabilidades que no puedan excluirse conforme a la legislación aplicable en México o en la jurisdicción del usuario. Los requisitos técnicos y regulatorios concretos dependen del producto, país y forma de comercialización y deben ser revisados por el fabricante con profesionales competentes cuando corresponda.

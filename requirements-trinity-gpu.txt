@@ -1,0 +1,4 @@
+# ONNX Runtime 1.23.2: CUDA 12.8 + cuDNN 9 on Windows x64 / Python 3.11.
+# Pin prevents automatic upgrade to CUDA 13-only releases.
+# extras supply CUDA/cuDNN DLLs without system-wide toolkit install.
+onnxruntime-gpu[cuda,cudnn]==1.23.2

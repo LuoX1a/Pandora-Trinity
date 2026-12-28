@@ -1,0 +1,29 @@
+PANDORA TRINITY · 1.5.4e · R15
+DESCENDANT (MÉXICO)
+VIGENCIA · DICIEMBRE DE 2026
+
+AVISO DE PRIVACIDAD · PANDORA TRINITY
+
+1. RESPONSABLE Y PROCESAMIENTO LOCAL
+Pandora Trinity es desarrollado y publicado por Descendant, desde los Estados Unidos Mexicanos (México). El seguimiento ocular y facial ordinario se ejecuta íntegramente de manera local en tu equipo Windows: Pandora Trinity no transmite vídeo de cámaras, biometría ocular/facial ni telemetría a servidores externos del editor para su funcionamiento.
+
+2. CÁMARAS Y RED LOCAL
+Pandora descubre módulos compatibles en tu red local y recibe vídeo de ojos y boca para estimar mirada, apertura de párpados y expresiones faciales. Procesa localmente direcciones IP de red local, identificadores de módulo, orientación y parámetros de cámara. Los flujos MJPEG viajan por HTTP local sin cifrado TLS para minimizar latencia y temperatura en el módulo. Utiliza siempre una red doméstica privada de confianza y nunca abras puertos del módulo hacia Internet.
+Al configurar ciertos módulos IVY compatibles por USB, la aplicación entrega únicamente al módulo las credenciales Wi-Fi que introduces para conectarlo a tu red local. En Trinity con Pandora OS, el descubrimiento habitual no requiere introducir contraseñas Wi-Fi en la aplicación de escritorio.
+
+3. CALIBRACIÓN Y PERFILES
+El Observatorio VR intercambia con Pandora Trinity, exclusivamente dentro de tu PC (loopback local autenticado), mediciones oculares, tiempos, pose del visor OpenXR, posiciones de objetivos y entradas de mandos para calibrar y verificar tu seguimiento. En tu equipo se guardan localmente la correspondencia cámara-ojo, referencias de apertura, ajustes de detección y perfiles de mirada para personalizar el funcionamiento.
+
+4. VRCHAT Y OTROS RECEPTORES
+El envío de seguimiento real a VRChat mediante OSC local comienza desactivado por defecto en R15. Puedes autorizarlo o detenerlo en cualquier momento desde Ajustes. En modo Trinity, el envío ocular requiere además activar la opción del perfil con una calibración válida. La detección de parámetros de avatar lee la configuración local o las respuestas OSC de VRChat en tu equipo para guardar un mapeo local por avatar.
+El simulador cuenta con un interruptor independiente para enviar datos sintéticos de prueba. El emisor del Estudio de Expresiones (PEP) tiene su propio destino configurable y requiere activarse manualmente en cada sesión. Los programas o servicios externos conectados tratan los datos que reciban bajo sus propias políticas. Desactivar el permiso en Pandora detiene de inmediato el envío futuro.
+
+5. DIAGNÓSTICO Y EXPORTACIONES
+La aplicación puede registrar eventos técnicos y fallos localmente. Si utilizas el Panel de Diagnóstico para marcar manualmente un problema (F8), puedes elegir adjuntar una captura puntual de ojos, boca, recortes y máscaras; dicha autorización es de un solo uso y se desmarca automáticamente tras esa marca manual. Un fallo automático nunca toma fotografías. Exportar un archivo ZIP de diagnóstico o grabar CSV/JSONL en el Estudio de Expresiones guarda los archivos únicamente en tu disco local y no los envía a Descendant. Revisa siempre el contenido antes de compartir cualquier archivo con terceros o soporte.
+
+6. CONSERVACIÓN Y CONTROL DEL USUARIO
+Tus ajustes, respaldos, perfiles y registros con rotación permanecen en tu equipo bajo tu control. La carpeta habitual de datos en Windows es %LOCALAPPDATA%\Pandora, las trazas locales del Observatorio se guardan en %LOCALAPPDATA%\PandorasWave\observatorio y los paquetes ZIP de diagnóstico se crean en Documents\PandoraDiagnostics dentro de tu carpeta de usuario.
+Si activas el modo de bandeja del sistema, cerrar la ventana principal puede mantener activo el seguimiento en segundo plano; elige Salir desde la bandeja para detener cámaras y OSC por completo. Con la aplicación cerrada, puedes inspeccionar o eliminar en cualquier momento tus carpetas locales de perfiles, registros y exportaciones.
+
+7. DERECHOS ARCO, CONTACTO Y ACTUALIZACIONES
+Conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP) de México y demás legislación aplicable, en el supuesto excepcional de que decidas enviar voluntariamente archivos de diagnóstico o consultas a soporte, Descendant los utilizará exclusivamente para diagnosticar y resolver tu solicitud y los eliminará una vez atendida o cuando lo solicites. Puedes ejercer tus derechos de Acceso, Rectificación, Cancelación y Oposición (ARCO), revocar tu consentimiento o consultar cambios a este aviso a través de los canales oficiales de contacto publicados en el repositorio oficial de GitHub de Pandora Trinity.

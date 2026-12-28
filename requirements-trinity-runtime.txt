@@ -1,0 +1,15 @@
+# Runtime-only dependencies for the Trinity / Classic R15 development build.
+# RITNet and Babble use ONNX Runtime, NOT PyTorch at runtime.
+# GazeML PyTorch/HDF5 was disabled in New Horizons 1.5.4e; do not install
+# 1-3 GB of unused PyTorch packages merely to run the camera tests.
+PySide6>=6.9
+requests
+opencv-python
+numpy
+pyserial
+python-osc
+zeroconf
+pillow
+psutil>=5.9
+cryptography>=42
+# No firmware maintenance utilities in R15.

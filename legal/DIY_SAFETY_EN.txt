@@ -1,0 +1,40 @@
+PANDORA TRINITY · 1.5.4e · R15
+DESCENDANT (MEXICO)
+EFFECTIVE · DECEMBER 2026
+
+IVY DIY AND THIRD-PARTY HARDWARE SAFETY
+
+IMPORTANT
+Camera connectivity or working tracking does not certify the safety of a build. This desktop edition does not modify device firmware, power supplies, or infrared emitters.
+
+1. BUILDER/MANUFACTURER RESPONSIBILITY
+The person or company assembling, modifying, or selling IVY-compatible hardware is responsible for evaluating and controlling the electrical, thermal, mechanical, and optical safety of its implementation, together with any applicable testing, labeling, warranty, or regulatory obligations.
+
+2. INFRARED EMITTERS
+Infrared radiation (such as around 850 nm or 940 nm) is wholly or largely invisible to the human eye. The absence of bright visible light, discomfort, or perceived heat does not demonstrate that close, sustained ocular exposure is safe.
+
+Use documented, traceable IR emitters with manufacturer datasheets and known characteristics. Avoid uncertain-source LEDs or components whose emitter type, wavelength, or radiant output cannot be verified.
+
+3. CURRENT LIMITING AND POWER
+Emitter current must be physically limited using a design appropriate for the actual LED and power source. Even on commercial USB camera modules with integrated IR LEDs, SMD current-limiting resistor values can vary across vendors and batches: always inspect and measure the actual resistor value, supply voltage, forward current, and component specifications with a multimeter and datasheet prior to assembly.
+
+4. OPTICS, POSITION, AND DISTANCE
+LED quantity, wavelength, current, duty cycle, beam angle, diffuser, orientation, eye distance, and mechanical geometry can materially alter corneal and retinal irradiance. Changing any of these elements requires a new photobiological safety assessment (e.g., against IEC 62471 criteria) by the person building or modifying the device.
+
+5. CAMERA AND REFERENCE DESIGN
+The IVY MKIV reference prototype uses UVC USB cameras based on the GC0308 sensor alongside near-infrared illumination around 850 nm, without specifying a universal resistor value due to vendor variations across commercial camera boards. A different camera or batch may require optical adjustments that must never be solved by improvisationally increasing IR power.
+
+6. TESTING AND USE NEAR EYES
+Do not use a prototype near your own eyes or another person's eyes until its electrical current limiting, insulation, thermal behavior, and optical safety have been verified. Products intended for third parties require a higher level of review, quality control, and documentation than a personal prototype.
+
+7. TEMPERATURE, BATTERY, AND WIRING
+Verify polarity, insulation, connections, passive SoC heatsink installation (mandatory on the Walnut Pi), battery charging/protection, component temperature, and mechanical integrity. Working software cannot necessarily detect incorrect wiring, an emitter operated outside specification, or an unsafe battery installation.
+
+8. OFFICIAL VS. DIY HARDWARE
+Descendant can only stand behind specifications, controls, and warranties expressly provided for hardware manufactured, sold, or certified by Descendant. Using Pandora Trinity or Pandora OS does not transform DIY or third-party hardware into official or certified hardware.
+
+9. DESIGN CHANGES
+If you change IR LEDs, wavelength, current, resistors, emitter count, driver, camera, lens, diffuser, position, operating distance, heatsink, battery, or power architecture, assume any prior safety assessment is no longer sufficient until the new design is evaluated.
+
+10. LEGAL RIGHTS AND RESPONSIBILITIES
+Nothing in this notice excludes consumer rights or liabilities that cannot be excluded under applicable law in Mexico or the user's jurisdiction. Specific technical and regulatory requirements depend on the product, jurisdiction, and method of commercialization and should be reviewed by the manufacturer with competent professionals where appropriate.

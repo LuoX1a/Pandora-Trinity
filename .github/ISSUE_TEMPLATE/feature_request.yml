@@ -1,0 +1,18 @@
+name: Sugerencia de función (Feature Request)
+description: Propón una mejora para Pandora Trinity, Observatorio VR o Pandora OS.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: ¿Qué problema resuelve o qué mejora aporta?
+      placeholder: Describe tu caso de uso en VRChat, calibración o hardware DIY.
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Solución propuesta
+    validations:
+      required: true

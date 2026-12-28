@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Reporte privado de seguridad (Security Advisory)
+    url: https://github.com/LuoX1a/Pandora-Trinity/security/advisories/new
+    about: Usa este canal privado para vulnerabilidades de seguridad (no abras un Issue público).
+  - name: Descargas oficiales y Pandora OS
+    url: https://github.com/LuoX1a/Pandora-Trinity/releases/latest
+    about: Instalador Windows, edición Portable e imagen Pandora OS v0.3.3.

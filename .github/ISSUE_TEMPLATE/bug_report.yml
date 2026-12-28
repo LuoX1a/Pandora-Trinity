@@ -1,0 +1,58 @@
+name: Reportar un fallo (Bug Report)
+description: Informa de un problema en Pandora Trinity o Pandora OS.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por ayudar a mejorar **Pandora Trinity**. Por tu privacidad, **no adjuntes contraseñas Wi-Fi ni fotografías personales de ojos o boca** en un Issue público.
+  - type: dropdown
+    id: component
+    attributes:
+      label: Componente afectado
+      options:
+        - Pandora Trinity (Windows x64)
+        - Observatorio VR (OpenXR)
+        - Pandora OS (Walnut Pi ZeroW)
+        - Integración VRChat OSC
+        - Documentación / Hardware DIY
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Versión instalada
+      placeholder: "Ej. Pandora Trinity v1.5.4e R15 (Setup.exe) / Pandora OS v0.3.3"
+    validations:
+      required: true
+  - type: input
+    id: hardware
+    attributes:
+      label: Equipo (GPU, visor VR y runtime OpenXR)
+      placeholder: "Ej. RTX 4070, Meta Quest 3, Virtual Desktop VDXR / SteamVR"
+    validations:
+      required: false
+  - type: textarea
+    id: steps
+    attributes:
+      label: Pasos para reproducir el problema
+      placeholder: |
+        1. Abrir Pandora Trinity...
+        2. Ir a...
+        3. Ocurre...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Comportamiento esperado vs. observado
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Fragmento de registro técnico (opcional, sin datos personales)
+      render: text
+    validations:
+      required: false

@@ -1,0 +1,50 @@
+PANDORA TRINITY · 1.5.4e · R15
+DESCENDANT (MÉXICO)
+VIGENCIA · DICIEMBRE DE 2026
+
+ACUERDO DE LICENCIA DE USUARIO FINAL (EULA)
+
+1. ACEPTACIÓN Y ALCANCE
+Al instalar, abrir o utilizar Pandora Trinity, aceptas este Acuerdo de Licencia de Usuario Final. Si no estás de acuerdo, no utilices el software. Este EULA regula Pandora Trinity y los componentes originales de Descendant incluidos en la distribución. Los componentes de terceros siguen sujetos a sus propias licencias.
+
+2. LICENCIA DE PANDORA TRINITY
+Descendant te concede una licencia limitada, no exclusiva y no transferible para instalar y utilizar Pandora Trinity en dispositivos compatibles. Puedes usar Pandora Trinity para fines personales, creativos, educativos y comerciales legítimos, incluida su utilización junto con hardware propio o de terceros, sujeto a estas condiciones.
+
+La licencia de uso de Pandora Trinity no transfiere la propiedad del software, de la marca, de los personajes, logotipos, diseños de interfaz ni de otros activos originales de Descendant.
+
+3. DISTRIBUCIÓN DEL SOFTWARE
+Salvo permiso escrito o una licencia separada que lo autorice, no puedes presentar una copia modificada, reempaquetada o renombrada de Pandora Trinity como producto oficial de Descendant. Los vendedores de hardware compatible deberán dirigir a sus clientes a una distribución oficial de Pandora Trinity cuando necesiten la aplicación.
+
+Esta cláusula no limita los derechos que una licencia de terceros pueda conceder sobre un componente de terceros específico.
+
+4. CONEXIÓN DE MÓDULOS IVY
+Esta edición permite detectar equipos compatibles y configurar la conexión de determinados módulos IVY. La programación de fábrica y la actualización del firmware quedan fuera de esta edición R15. La interoperabilidad con un equipo de terceros no implica certificación ni garantía de seguridad por Descendant.
+
+5. HARDWARE DIY Y DE TERCEROS
+Puedes construir hardware compatible con IVY para uso personal. También puede existir hardware comercial de terceros conforme a la Política de Uso IVY incluida con Pandora. La persona o empresa que diseña, ensambla, modifica o vende hardware no oficial es responsable de su fabricación, seguridad, cumplimiento normativo, garantía y soporte.
+
+6. PROPIEDAD INTELECTUAL Y MARCA
+Los nombres Pandora Trinity, IVY y Descendant, sus logotipos, personajes/mascotas, identidad visual y demás signos distintivos pertenecen a Descendant o a sus respectivos titulares. Este EULA no concede una licencia de marca para presentar productos de terceros como oficiales, certificados, autorizados o fabricados por Descendant.
+
+7. COMPONENTES DE TERCEROS
+Pandora Trinity incluye o puede interactuar con componentes licenciados por terceros. Sus avisos y licencias se encuentran en la sección “Licencias de terceros”. Nada en este EULA reduce los derechos que dichas licencias conceden ni amplía las obligaciones de sus titulares.
+
+Los derechos de los componentes de terceros se conservan, incluidos los de modificación, sustitución o depuración de bibliotecas que permitan sus licencias. Cada archivo de código que se publique con una licencia propia se rige por ella.
+
+8. SEGURIDAD Y USO RESPONSABLE
+El usuario deberá seguir las advertencias de hardware, alimentación, temperatura y seguridad óptica proporcionadas por Pandora Trinity y por la documentación de referencia IVY. En particular, la radiación infrarroja (como la de emisores cercanos a 850 nm) puede ser parcial o totalmente invisible y no debe asumirse segura únicamente porque no pueda verse a simple vista.
+
+9. SIN GARANTÍAS ADICIONALES SOBRE HARDWARE NO OFICIAL
+En la medida permitida por la ley, Descendant no garantiza la calidad, seguridad, compatibilidad o funcionamiento de hardware DIY o de terceros que no haya fabricado, vendido o certificado expresamente. Nada de lo anterior excluye derechos o responsabilidades que no puedan excluirse legalmente.
+
+10. ACTUALIZACIONES
+Las versiones futuras pueden cambiar funciones, compatibilidad y requisitos. Consulta las condiciones de la versión que instales y los avisos del canal de distribución oficial.
+
+11. TERMINACIÓN
+Descendant puede dar por terminada la licencia de los componentes propios de Pandora Trinity ante un incumplimiento sustancial de este EULA. La terminación no elimina ni altera derechos independientes concedidos por licencias de terceros.
+
+12. DERECHOS OBLIGATORIOS DEL CONSUMIDOR
+Nada en este EULA pretende excluir garantías, remedios o derechos que la legislación aplicable no permita renunciar o limitar.
+
+13. TITULARIDAD, JURISDICCIÓN Y CONTACTO
+Pandora Trinity es desarrollado, publicado y licenciado por Descendant, desde los Estados Unidos Mexicanos (México), con vigencia a partir de diciembre de 2026. Salvo disposición imperativa aplicable al consumidor en su lugar de residencia, este acuerdo se rige por las leyes aplicables en México. Para soporte y avisos oficiales, consulta el canal de distribución y repositorio oficial de Pandora Trinity en GitHub.

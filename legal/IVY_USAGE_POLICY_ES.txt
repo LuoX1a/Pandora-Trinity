@@ -1,0 +1,64 @@
+PANDORA TRINITY · 1.5.4e · R15
+DESCENDANT (MÉXICO)
+VIGENCIA · DICIEMBRE DE 2026
+
+POLÍTICA DE USO IVY · DIY, COMERCIAL Y MARCA
+
+OBJETIVO
+IVY pretende ser un ecosistema accesible: las personas deben poder construir, estudiar, modificar y utilizar hardware compatible sin un peaje económico obligatorio, mientras Descendant conserva una distinción clara entre hardware comunitario y productos oficiales.
+
+1. USO PERSONAL Y DIY
+Se permite construir y utilizar módulos IVY compatibles para uso personal, educativo, experimental y de desarrollo, sujeto a las licencias que acompañen a cada archivo, componente de software, imagen de sistema o documentación.
+
+2. USO COMERCIAL SIN REGALÍAS AUTOMÁTICAS
+Descendant permite, bajo esta política, fabricar y vender hardware de terceros basado en los diseños, documentación o software IVY que Descendant haya puesto expresamente a disposición para ese fin. No se exige una regalía ni una tarifa simplemente por vender dicho hardware compatible.
+
+Esta autorización es no exclusiva y está condicionada al cumplimiento de esta política y de cualquier licencia específica aplicable a los archivos utilizados.
+
+3. MARCA PROPIA OBLIGATORIA PARA TERCEROS
+Un producto comercial de terceros debe venderse bajo la marca y nombre del propio fabricante/vendedor. Puede describir de forma veraz la compatibilidad con IVY/Pandora Trinity, pero no debe utilizar “IVY” como si fuera la marca principal del producto de una forma que razonablemente haga creer que fue fabricado por Descendant.
+
+Ejemplos generalmente aceptables:
+- “FoxTrack Eye Module — compatible con IVY”
+- “Basado en el proyecto IVY de Descendant”
+- “Diseñado para funcionar con Pandora Trinity”
+- “Hardware comunitario/no oficial compatible con IVY”
+
+4. DENOMINACIONES RESERVADAS
+Sin autorización escrita de Descendant, un tercero no puede presentar su producto como:
+- IVY Official / Official IVY
+- IVY Certified
+- Descendant Certified
+- Authorized IVY Partner
+- fabricado, certificado, aprobado, respaldado o garantizado por Descendant
+- cualquier denominación o presentación razonablemente equivalente que cause confusión.
+
+5. ATRIBUCIÓN COMERCIAL
+Cuando un producto comercial utilice sistema/firmware IVY oficial, documentación de referencia IVY o diseños IVY proporcionados por Descendant, deberá incluir una atribución razonablemente visible en la página del producto, documentación, empaque o material equivalente:
+
+“Based on the IVY project by Descendant. Designed for use with Pandora Trinity.”
+
+Puede utilizarse una traducción fiel. No es necesario convertir la atribución en el elemento principal del empaque ni sacrificar la identidad propia del fabricante.
+
+6. DISTRIBUCIÓN DE PANDORA TRINITY
+Los vendedores deben dirigir a los usuarios a una distribución oficial de Pandora Trinity. Salvo permiso separado, no deben reempaquetar, renombrar o distribuir una versión modificada de Pandora Trinity como si fuera su propia aplicación o una versión oficial de Descendant.
+
+7. MARCAS, LOGOTIPOS Y PERSONAJES
+Esta política NO concede derechos comerciales sobre Pandora Trinity, IVY, Descendant, sus logotipos, el personaje/mascota IVY o Pandora Fox, ilustraciones, identidad visual, packaging o signos distintivos. El uso descriptivo de nombres para indicar compatibilidad debe ser razonable, veraz y no confuso.
+
+8. HARDWARE OFICIAL Y CERTIFICACIÓN FUTURA
+“IVY Official” se reserva para hardware fabricado por Descendant o fabricado/distribuido bajo autorización escrita de Descendant. Descendant podrá crear posteriormente programas como IVY Certified o Authorized IVY Partner con validación técnica, soporte, uso ampliado de marca u otros beneficios bajo acuerdos separados.
+
+9. ACUERDOS COMERCIALES SEPARADOS
+Descendant puede ofrecer licencias de marca, acuerdos de fabricación, certificación, colaboración, distribución o soporte bajo términos distintos. Esta política no obliga a Descendant a conceder las mismas condiciones en acuerdos comerciales especiales.
+
+10. SEGURIDAD Y RESPONSABILIDAD DEL FABRICANTE
+La autorización comercial no constituye certificación de seguridad. Cada fabricante/vendedor de terceros es responsable de su producto, incluyendo selección de componentes, diseño eléctrico, emisores ópticos infrarrojos, limitación de corriente, batería/alimentación, temperatura, montaje, control de calidad, cumplimiento normativo, garantía y soporte.
+
+11. MEJORAS Y CÓDIGO FUENTE
+Esta política no es, por sí misma, una licencia open-source del software, sistema o hardware propio. Los archivos que Descendant publique como código/diseño abierto deberán identificar su licencia específica. En caso de conflicto, la licencia específica del archivo gobierna los derechos de copia, modificación y redistribución de ese archivo. Esta política continúa gobernando el uso de marca y las declaraciones de oficialidad/certificación en la medida legalmente aplicable.
+
+Publicar una descarga en Microsoft Store o GitHub no otorga por sí mismo una licencia sobre el código propio, los personajes, la marca o los archivos de fabricación.
+
+12. INCUMPLIMIENTO
+La autorización concedida por esta política puede terminar para una parte que incumpla materialmente estas condiciones y no corrija el incumplimiento después de una notificación razonable cuando la ley lo requiera. Los derechos concedidos independientemente por licencias de terceros no se ven eliminados por esta política.

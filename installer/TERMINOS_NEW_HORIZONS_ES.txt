@@ -1,0 +1,230 @@
+PANDORA TRINITY · 1.5.4e · R15
+DESCENDANT (MÉXICO)
+VIGENCIA · DICIEMBRE DE 2026
+
+ACUERDO DE LICENCIA DE USUARIO FINAL (EULA)
+
+1. ACEPTACIÓN Y ALCANCE
+Al instalar, abrir o utilizar Pandora Trinity, aceptas este Acuerdo de Licencia de Usuario Final. Si no estás de acuerdo, no utilices el software. Este EULA regula Pandora Trinity y los componentes originales de Descendant incluidos en la distribución. Los componentes de terceros siguen sujetos a sus propias licencias.
+
+2. LICENCIA DE PANDORA TRINITY
+Descendant te concede una licencia limitada, no exclusiva y no transferible para instalar y utilizar Pandora Trinity en dispositivos compatibles. Puedes usar Pandora Trinity para fines personales, creativos, educativos y comerciales legítimos, incluida su utilización junto con hardware propio o de terceros, sujeto a estas condiciones.
+
+La licencia de uso de Pandora Trinity no transfiere la propiedad del software, de la marca, de los personajes, logotipos, diseños de interfaz ni de otros activos originales de Descendant.
+
+3. DISTRIBUCIÓN DEL SOFTWARE
+Salvo permiso escrito o una licencia separada que lo autorice, no puedes presentar una copia modificada, reempaquetada o renombrada de Pandora Trinity como producto oficial de Descendant. Los vendedores de hardware compatible deberán dirigir a sus clientes a una distribución oficial de Pandora Trinity cuando necesiten la aplicación.
+
+Esta cláusula no limita los derechos que una licencia de terceros pueda conceder sobre un componente de terceros específico.
+
+4. CONEXIÓN DE MÓDULOS IVY
+Esta edición permite detectar equipos compatibles y configurar la conexión de determinados módulos IVY. La programación de fábrica y la actualización del firmware quedan fuera de esta edición R15. La interoperabilidad con un equipo de terceros no implica certificación ni garantía de seguridad por Descendant.
+
+5. HARDWARE DIY Y DE TERCEROS
+Puedes construir hardware compatible con IVY para uso personal. También puede existir hardware comercial de terceros conforme a la Política de Uso IVY incluida con Pandora. La persona o empresa que diseña, ensambla, modifica o vende hardware no oficial es responsable de su fabricación, seguridad, cumplimiento normativo, garantía y soporte.
+
+6. PROPIEDAD INTELECTUAL Y MARCA
+Los nombres Pandora Trinity, IVY y Descendant, sus logotipos, personajes/mascotas, identidad visual y demás signos distintivos pertenecen a Descendant o a sus respectivos titulares. Este EULA no concede una licencia de marca para presentar productos de terceros como oficiales, certificados, autorizados o fabricados por Descendant.
+
+7. COMPONENTES DE TERCEROS
+Pandora Trinity incluye o puede interactuar con componentes licenciados por terceros. Sus avisos y licencias se encuentran en la sección “Licencias de terceros”. Nada en este EULA reduce los derechos que dichas licencias conceden ni amplía las obligaciones de sus titulares.
+
+Los derechos de los componentes de terceros se conservan, incluidos los de modificación, sustitución o depuración de bibliotecas que permitan sus licencias. Cada archivo de código que se publique con una licencia propia se rige por ella.
+
+8. SEGURIDAD Y USO RESPONSABLE
+El usuario deberá seguir las advertencias de hardware, alimentación, temperatura y seguridad óptica proporcionadas por Pandora Trinity y por la documentación de referencia IVY. En particular, la radiación infrarroja (como la de emisores cercanos a 850 nm) puede ser parcial o totalmente invisible y no debe asumirse segura únicamente porque no pueda verse a simple vista.
+
+9. SIN GARANTÍAS ADICIONALES SOBRE HARDWARE NO OFICIAL
+En la medida permitida por la ley, Descendant no garantiza la calidad, seguridad, compatibilidad o funcionamiento de hardware DIY o de terceros que no haya fabricado, vendido o certificado expresamente. Nada de lo anterior excluye derechos o responsabilidades que no puedan excluirse legalmente.
+
+10. ACTUALIZACIONES
+Las versiones futuras pueden cambiar funciones, compatibilidad y requisitos. Consulta las condiciones de la versión que instales y los avisos del canal de distribución oficial.
+
+11. TERMINACIÓN
+Descendant puede dar por terminada la licencia de los componentes propios de Pandora Trinity ante un incumplimiento sustancial de este EULA. La terminación no elimina ni altera derechos independientes concedidos por licencias de terceros.
+
+12. DERECHOS OBLIGATORIOS DEL CONSUMIDOR
+Nada en este EULA pretende excluir garantías, remedios o derechos que la legislación aplicable no permita renunciar o limitar.
+
+13. TITULARIDAD, JURISDICCIÓN Y CONTACTO
+Pandora Trinity es desarrollado, publicado y licenciado por Descendant, desde los Estados Unidos Mexicanos (México), con vigencia a partir de diciembre de 2026. Salvo disposición imperativa aplicable al consumidor en su lugar de residencia, este acuerdo se rige por las leyes aplicables en México. Para soporte y avisos oficiales, consulta el canal de distribución y repositorio oficial de Pandora Trinity en GitHub.
+
+--------------------------------------------------------------
+
+PANDORA TRINITY · 1.5.4e · R15
+DESCENDANT (MÉXICO)
+VIGENCIA · DICIEMBRE DE 2026
+
+TÉRMINOS Y CONDICIONES DE USO
+
+1. OBJETO
+Estos términos se aplican a Pandora Trinity, su calibración ocular en el Observatorio y los recursos originales de Descendant suministrados con esta edición. Cada componente de terceros conserva su propia licencia.
+
+2. USO PERMITIDO
+Puedes utilizar Pandora Trinity para tracking, creación de contenido, entretenimiento, investigación, desarrollo, demostraciones y actividades comerciales legítimas. El uso comercial de la aplicación no convierte automáticamente a un producto de terceros en producto oficial o certificado por Descendant.
+
+3. INTEROPERABILIDAD Y HARDWARE COMPATIBLE
+Descendant busca permitir un ecosistema donde puedan existir módulos oficiales, proyectos DIY y hardware de terceros compatible. “Compatible con IVY” describe interoperabilidad. No significa “IVY oficial”, certificación, aprobación, garantía ni relación comercial con Descendant.
+
+4. CONEXIÓN Y RESULTADOS
+Esta edición recibe imágenes desde equipos compatibles. El visor, los mandos, las cámaras, el entorno OpenXR y los servicios de terceros tienen requisitos propios. La calibración se ajusta al montaje y al usuario. Las estimaciones pueden perder precisión con reflejos, oclusiones o cambios de posición. Esta edición R15 no instala firmware desde la aplicación de escritorio.
+
+5. HARDWARE NO OFICIAL
+Quien fabrique o venda hardware no oficial asume la responsabilidad de diseño, componentes, montaje, pruebas, calidad, soporte, garantías, seguridad eléctrica/térmica/óptica y cumplimiento aplicable a su propio producto. Descendant no se convierte en fabricante o certificador de dicho hardware por proporcionar Pandora Trinity, documentación o sistema operativo compatible.
+
+6. USO DE MARCA
+El uso descriptivo de “compatible con IVY” o “diseñado para Pandora Trinity” puede permitirse conforme a la Política de Uso IVY. No se permite generar confusión sobre origen, patrocinio o certificación. Los sellos y denominaciones de producto oficial/certificado quedan reservados.
+
+7. ACTIVIDAD COMERCIAL Y ATRIBUCIÓN
+El uso comercial de diseños, sistema operativo o documentación IVY autorizados bajo la Política de Uso IVY no requiere regalías automáticas. Cuando una oferta comercial dependa del proyecto IVY de Descendant, debe conservar una atribución razonable y remitir a una distribución oficial de Pandora Trinity. Los detalles se establecen en la Política de Uso IVY.
+
+8. TERCEROS
+VRChat y otros productos/servicios de terceros mantienen sus propias condiciones. La compatibilidad con ellos no implica afiliación, patrocinio o garantía por sus respectivos titulares.
+
+9. DISPONIBILIDAD Y CAMBIOS
+Pandora Trinity puede evolucionar. Descendant puede corregir errores, cambiar funciones o retirar funciones experimentales. Cuando una actualización requiera cambios jurídicos materiales, se presentará una nueva versión de los términos cuando corresponda.
+
+10. RESPONSABILIDAD Y LEY APLICABLE
+Cada parte conserva las responsabilidades que le correspondan conforme a la legislación aplicable. Ninguna cláusula pretende excluir responsabilidad o derechos que legalmente no puedan excluirse. Estos términos se rigen e interpretan conforme a las leyes aplicables de los Estados Unidos Mexicanos (México), sometiéndose cualquier controversia a los tribunales competentes en México, sin perjuicio de los derechos y fueros irrenunciables que correspondan al consumidor conforme a la legislación imperativa de su lugar de residencia.
+
+--------------------------------------------------------------
+
+PANDORA TRINITY · 1.5.4e · R15
+DESCENDANT (MÉXICO)
+VIGENCIA · DICIEMBRE DE 2026
+
+POLÍTICA DE USO IVY · DIY, COMERCIAL Y MARCA
+
+OBJETIVO
+IVY pretende ser un ecosistema accesible: las personas deben poder construir, estudiar, modificar y utilizar hardware compatible sin un peaje económico obligatorio, mientras Descendant conserva una distinción clara entre hardware comunitario y productos oficiales.
+
+1. USO PERSONAL Y DIY
+Se permite construir y utilizar módulos IVY compatibles para uso personal, educativo, experimental y de desarrollo, sujeto a las licencias que acompañen a cada archivo, componente de software, imagen de sistema o documentación.
+
+2. USO COMERCIAL SIN REGALÍAS AUTOMÁTICAS
+Descendant permite, bajo esta política, fabricar y vender hardware de terceros basado en los diseños, documentación o software IVY que Descendant haya puesto expresamente a disposición para ese fin. No se exige una regalía ni una tarifa simplemente por vender dicho hardware compatible.
+
+Esta autorización es no exclusiva y está condicionada al cumplimiento de esta política y de cualquier licencia específica aplicable a los archivos utilizados.
+
+3. MARCA PROPIA OBLIGATORIA PARA TERCEROS
+Un producto comercial de terceros debe venderse bajo la marca y nombre del propio fabricante/vendedor. Puede describir de forma veraz la compatibilidad con IVY/Pandora Trinity, pero no debe utilizar “IVY” como si fuera la marca principal del producto de una forma que razonablemente haga creer que fue fabricado por Descendant.
+
+Ejemplos generalmente aceptables:
+- “FoxTrack Eye Module — compatible con IVY”
+- “Basado en el proyecto IVY de Descendant”
+- “Diseñado para funcionar con Pandora Trinity”
+- “Hardware comunitario/no oficial compatible con IVY”
+
+4. DENOMINACIONES RESERVADAS
+Sin autorización escrita de Descendant, un tercero no puede presentar su producto como:
+- IVY Official / Official IVY
+- IVY Certified
+- Descendant Certified
+- Authorized IVY Partner
+- fabricado, certificado, aprobado, respaldado o garantizado por Descendant
+- cualquier denominación o presentación razonablemente equivalente que cause confusión.
+
+5. ATRIBUCIÓN COMERCIAL
+Cuando un producto comercial utilice sistema/firmware IVY oficial, documentación de referencia IVY o diseños IVY proporcionados por Descendant, deberá incluir una atribución razonablemente visible en la página del producto, documentación, empaque o material equivalente:
+
+“Based on the IVY project by Descendant. Designed for use with Pandora Trinity.”
+
+Puede utilizarse una traducción fiel. No es necesario convertir la atribución en el elemento principal del empaque ni sacrificar la identidad propia del fabricante.
+
+6. DISTRIBUCIÓN DE PANDORA TRINITY
+Los vendedores deben dirigir a los usuarios a una distribución oficial de Pandora Trinity. Salvo permiso separado, no deben reempaquetar, renombrar o distribuir una versión modificada de Pandora Trinity como si fuera su propia aplicación o una versión oficial de Descendant.
+
+7. MARCAS, LOGOTIPOS Y PERSONAJES
+Esta política NO concede derechos comerciales sobre Pandora Trinity, IVY, Descendant, sus logotipos, el personaje/mascota IVY o Pandora Fox, ilustraciones, identidad visual, packaging o signos distintivos. El uso descriptivo de nombres para indicar compatibilidad debe ser razonable, veraz y no confuso.
+
+8. HARDWARE OFICIAL Y CERTIFICACIÓN FUTURA
+“IVY Official” se reserva para hardware fabricado por Descendant o fabricado/distribuido bajo autorización escrita de Descendant. Descendant podrá crear posteriormente programas como IVY Certified o Authorized IVY Partner con validación técnica, soporte, uso ampliado de marca u otros beneficios bajo acuerdos separados.
+
+9. ACUERDOS COMERCIALES SEPARADOS
+Descendant puede ofrecer licencias de marca, acuerdos de fabricación, certificación, colaboración, distribución o soporte bajo términos distintos. Esta política no obliga a Descendant a conceder las mismas condiciones en acuerdos comerciales especiales.
+
+10. SEGURIDAD Y RESPONSABILIDAD DEL FABRICANTE
+La autorización comercial no constituye certificación de seguridad. Cada fabricante/vendedor de terceros es responsable de su producto, incluyendo selección de componentes, diseño eléctrico, emisores ópticos infrarrojos, limitación de corriente, batería/alimentación, temperatura, montaje, control de calidad, cumplimiento normativo, garantía y soporte.
+
+11. MEJORAS Y CÓDIGO FUENTE
+Esta política no es, por sí misma, una licencia open-source del software, sistema o hardware propio. Los archivos que Descendant publique como código/diseño abierto deberán identificar su licencia específica. En caso de conflicto, la licencia específica del archivo gobierna los derechos de copia, modificación y redistribución de ese archivo. Esta política continúa gobernando el uso de marca y las declaraciones de oficialidad/certificación en la medida legalmente aplicable.
+
+Publicar una descarga en Microsoft Store o GitHub no otorga por sí mismo una licencia sobre el código propio, los personajes, la marca o los archivos de fabricación.
+
+12. INCUMPLIMIENTO
+La autorización concedida por esta política puede terminar para una parte que incumpla materialmente estas condiciones y no corrija el incumplimiento después de una notificación razonable cuando la ley lo requiera. Los derechos concedidos independientemente por licencias de terceros no se ven eliminados por esta política.
+
+--------------------------------------------------------------
+
+PANDORA TRINITY · 1.5.4e · R15
+DESCENDANT (MÉXICO)
+VIGENCIA · DICIEMBRE DE 2026
+
+SEGURIDAD DE HARDWARE IVY DIY Y DE TERCEROS
+
+IMPORTANTE
+Que una cámara se conecte o que el seguimiento funcione no certifica la seguridad del montaje. Esta edición de escritorio no modifica el firmware, la alimentación ni los emisores infrarrojos.
+
+1. RESPONSABILIDAD DEL CONSTRUCTOR/FABRICANTE
+La persona o empresa que ensambla, modifica o vende hardware IVY-compatible es responsable de evaluar y controlar la seguridad eléctrica, térmica, mecánica y óptica de su implementación, además de cualquier obligación normativa, etiquetado, garantía o prueba aplicable.
+
+2. EMISORES INFRARROJOS
+La radiación infrarroja (por ejemplo, en torno a 850 nm o 940 nm) es total o mayoritariamente invisible al ojo humano. La ausencia de luz visible intensa, molestia o sensación de calor no demuestra que una exposición ocular cercana y prolongada sea segura.
+
+Utiliza emisores IR documentados y trazables, con hoja de datos del fabricante y parámetros conocidos. Evita LEDs de procedencia incierta o componentes cuyo emisor, longitud de onda o potencia radiante no puedan verificarse.
+
+3. LIMITACIÓN DE CORRIENTE Y ALIMENTACIÓN
+La corriente de los emisores debe estar limitada físicamente mediante un diseño apropiado para el LED y la fuente utilizados. Incluso en módulos comerciales de cámara USB con LEDs IR integrados, el valor de la resistencia limitadora puede variar entre proveedores o lotes: verifica siempre con multímetro y hoja de datos la resistencia real, tensión, corriente directa y especificaciones del componente antes del montaje.
+
+4. ÓPTICA, POSICIÓN Y DISTANCIA
+La cantidad de LEDs, longitud de onda, corriente, ciclo de trabajo, ángulo óptico, difusor, orientación, distancia al ojo y geometría mecánica pueden cambiar materialmente la irradiancia recibida por la córnea y la retina. Cambiar cualquiera de estos elementos requiere una nueva evaluación de seguridad fotobiológica (p. ej. conforme a criterios IEC 62471) por quien realiza la construcción o modificación.
+
+5. CÁMARA Y DISEÑO DE REFERENCIA
+El montaje de referencia IVY MKIV utiliza cámaras USB UVC basadas en el sensor GC0308 junto con iluminación infrarroja cercana a 850 nm, sin declarar un valor universal de resistencia debido a las variaciones entre módulos comerciales. Una cámara o lote distinto puede requerir ajustes ópticos que nunca deben resolverse aumentando potencia IR de forma improvisada.
+
+6. PRUEBAS Y USO CERCA DE LOS OJOS
+No utilices un prototipo cerca de tus ojos ni de los ojos de otra persona hasta haber verificado su limitación eléctrica, aislamiento, temperatura y seguridad óptica. Los productos destinados a terceros requieren un nivel de revisión, control de calidad y documentación mayor que un prototipo personal.
+
+7. TEMPERATURA, BATERÍA Y CABLEADO
+Verifica polaridad, aislamiento, conexiones, disipación pasiva del procesador (obligatoria en la Walnut Pi), carga/protección de batería, temperatura de componentes y resistencia mecánica. Un software funcional no detecta necesariamente un error de cableado, un LED operando fuera de especificación o una batería instalada de forma insegura.
+
+8. HARDWARE OFICIAL VS. DIY
+Descendant sólo puede responsabilizarse de las especificaciones, controles y garantías que expresamente ofrezca para hardware que fabrique, venda o certifique. El uso de Pandora Trinity o de Pandora OS no transforma un dispositivo DIY o de terceros en hardware oficial o certificado.
+
+9. CAMBIOS AL DISEÑO
+Si modificas LEDs IR, longitud de onda, corriente, resistencias, cantidad de emisores, driver, cámara, lente, difusor, posición, distancia de operación, disipador, batería o alimentación, asume que cualquier evaluación anterior ya no es suficiente hasta verificar el nuevo diseño.
+
+10. DERECHOS Y RESPONSABILIDADES LEGALES
+Nada de este aviso excluye derechos del consumidor o responsabilidades que no puedan excluirse conforme a la legislación aplicable en México o en la jurisdicción del usuario. Los requisitos técnicos y regulatorios concretos dependen del producto, país y forma de comercialización y deben ser revisados por el fabricante con profesionales competentes cuando corresponda.
+
+--------------------------------------------------------------
+
+PANDORA TRINITY · 1.5.4e · R15
+DESCENDANT (MÉXICO)
+VIGENCIA · DICIEMBRE DE 2026
+
+AVISO DE PRIVACIDAD · PANDORA TRINITY
+
+1. RESPONSABLE Y PROCESAMIENTO LOCAL
+Pandora Trinity es desarrollado y publicado por Descendant, desde los Estados Unidos Mexicanos (México). El seguimiento ocular y facial ordinario se ejecuta íntegramente de manera local en tu equipo Windows: Pandora Trinity no transmite vídeo de cámaras, biometría ocular/facial ni telemetría a servidores externos del editor para su funcionamiento.
+
+2. CÁMARAS Y RED LOCAL
+Pandora descubre módulos compatibles en tu red local y recibe vídeo de ojos y boca para estimar mirada, apertura de párpados y expresiones faciales. Procesa localmente direcciones IP de red local, identificadores de módulo, orientación y parámetros de cámara. Los flujos MJPEG viajan por HTTP local sin cifrado TLS para minimizar latencia y temperatura en el módulo. Utiliza siempre una red doméstica privada de confianza y nunca abras puertos del módulo hacia Internet.
+Al configurar ciertos módulos IVY compatibles por USB, la aplicación entrega únicamente al módulo las credenciales Wi-Fi que introduces para conectarlo a tu red local. En Trinity con Pandora OS, el descubrimiento habitual no requiere introducir contraseñas Wi-Fi en la aplicación de escritorio.
+
+3. CALIBRACIÓN Y PERFILES
+El Observatorio VR intercambia con Pandora Trinity, exclusivamente dentro de tu PC (loopback local autenticado), mediciones oculares, tiempos, pose del visor OpenXR, posiciones de objetivos y entradas de mandos para calibrar y verificar tu seguimiento. En tu equipo se guardan localmente la correspondencia cámara-ojo, referencias de apertura, ajustes de detección y perfiles de mirada para personalizar el funcionamiento.
+
+4. VRCHAT Y OTROS RECEPTORES
+El envío de seguimiento real a VRChat mediante OSC local comienza desactivado por defecto en R15. Puedes autorizarlo o detenerlo en cualquier momento desde Ajustes. En modo Trinity, el envío ocular requiere además activar la opción del perfil con una calibración válida. La detección de parámetros de avatar lee la configuración local o las respuestas OSC de VRChat en tu equipo para guardar un mapeo local por avatar.
+El simulador cuenta con un interruptor independiente para enviar datos sintéticos de prueba. El emisor del Estudio de Expresiones (PEP) tiene su propio destino configurable y requiere activarse manualmente en cada sesión. Los programas o servicios externos conectados tratan los datos que reciban bajo sus propias políticas. Desactivar el permiso en Pandora detiene de inmediato el envío futuro.
+
+5. DIAGNÓSTICO Y EXPORTACIONES
+La aplicación puede registrar eventos técnicos y fallos localmente. Si utilizas el Panel de Diagnóstico para marcar manualmente un problema (F8), puedes elegir adjuntar una captura puntual de ojos, boca, recortes y máscaras; dicha autorización es de un solo uso y se desmarca automáticamente tras esa marca manual. Un fallo automático nunca toma fotografías. Exportar un archivo ZIP de diagnóstico o grabar CSV/JSONL en el Estudio de Expresiones guarda los archivos únicamente en tu disco local y no los envía a Descendant. Revisa siempre el contenido antes de compartir cualquier archivo con terceros o soporte.
+
+6. CONSERVACIÓN Y CONTROL DEL USUARIO
+Tus ajustes, respaldos, perfiles y registros con rotación permanecen en tu equipo bajo tu control. La carpeta habitual de datos en Windows es %LOCALAPPDATA%\Pandora, las trazas locales del Observatorio se guardan en %LOCALAPPDATA%\PandorasWave\observatorio y los paquetes ZIP de diagnóstico se crean en Documents\PandoraDiagnostics dentro de tu carpeta de usuario.
+Si activas el modo de bandeja del sistema, cerrar la ventana principal puede mantener activo el seguimiento en segundo plano; elige Salir desde la bandeja para detener cámaras y OSC por completo. Con la aplicación cerrada, puedes inspeccionar o eliminar en cualquier momento tus carpetas locales de perfiles, registros y exportaciones.
+
+7. DERECHOS ARCO, CONTACTO Y ACTUALIZACIONES
+Conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP) de México y demás legislación aplicable, en el supuesto excepcional de que decidas enviar voluntariamente archivos de diagnóstico o consultas a soporte, Descendant los utilizará exclusivamente para diagnosticar y resolver tu solicitud y los eliminará una vez atendida o cuando lo solicites. Puedes ejercer tus derechos de Acceso, Rectificación, Cancelación y Oposición (ARCO), revocar tu consentimiento o consultar cambios a este aviso a través de los canales oficiales de contacto publicados en el repositorio oficial de GitHub de Pandora Trinity.

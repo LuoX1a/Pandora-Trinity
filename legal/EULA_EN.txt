@@ -1,0 +1,50 @@
+PANDORA TRINITY · 1.5.4e · R15
+DESCENDANT (MEXICO)
+EFFECTIVE · DECEMBER 2026
+
+END USER LICENSE AGREEMENT (EULA)
+
+1. ACCEPTANCE AND SCOPE
+By installing, opening, or using Pandora Trinity, you agree to this End User License Agreement. If you do not agree, do not use the software. This EULA governs Pandora Trinity and original components created by Descendant included in the distribution. Third-party components remain governed by their own licenses.
+
+2. PANDORA TRINITY LICENSE
+Descendant grants you a limited, non-exclusive, non-transferable license to install and use Pandora Trinity on compatible devices. Pandora Trinity may be used for legitimate personal, creative, educational, and commercial purposes, including use with your own or third-party hardware, subject to these terms.
+
+This license does not transfer ownership of the software, trademarks, characters, logos, interface designs, or other original Descendant assets.
+
+3. SOFTWARE DISTRIBUTION
+Unless written permission or a separate license allows it, you may not present a modified, repackaged, or renamed copy of Pandora Trinity as an official Descendant product. Sellers of compatible hardware should direct customers to an official Pandora Trinity distribution when the application is required.
+
+This clause does not restrict rights granted by a third-party license for a specific third-party component.
+
+4. IVY MODULE CONNECTION
+This edition can discover compatible devices and configure connectivity on supported IVY modules. Factory programming and firmware updates are outside the scope of this R15 edition. Interoperability with third-party hardware does not imply certification or a safety guarantee by Descendant.
+
+5. DIY AND THIRD-PARTY HARDWARE
+You may build IVY-compatible hardware for personal use. Third-party commercial hardware may also be permitted under the included IVY Usage Policy. The person or company that designs, assembles, modifies, or sells unofficial hardware is responsible for its manufacturing, safety, regulatory compliance, warranty, and support.
+
+6. INTELLECTUAL PROPERTY AND BRAND
+The names Pandora Trinity, IVY, and Descendant, together with their logos, characters/mascots, visual identity, and other distinctive brand assets, belong to Descendant or their respective rights holders. This EULA does not grant a trademark license to represent third-party products as official, certified, authorized, or manufactured by Descendant.
+
+7. THIRD-PARTY COMPONENTS
+Pandora Trinity includes or may interact with third-party licensed components. Their notices and licenses are available under “Third-party licenses”. Nothing in this EULA reduces rights granted by those licenses or expands the obligations of their licensors.
+
+Third-party rights are preserved, including rights to modify, replace, or debug libraries as permitted by their licenses. Each source file published under its own license is governed by that license.
+
+8. SAFETY AND RESPONSIBLE USE
+Users must follow hardware, power, thermal, and optical-safety notices provided by Pandora Trinity and the IVY reference documentation. In particular, infrared radiation (such as near-infrared emitters around 850 nm) may be partially or wholly invisible and must not be assumed safe merely because it cannot be seen by the naked eye.
+
+9. NO ADDITIONAL WARRANTY FOR UNOFFICIAL HARDWARE
+To the extent permitted by law, Descendant does not warrant the quality, safety, compatibility, or operation of DIY or third-party hardware that Descendant did not manufacture, sell, or expressly certify. Nothing here excludes rights or liabilities that applicable law does not permit to be excluded.
+
+10. UPDATES
+Future versions may change features, compatibility, and requirements. Review the terms for the version you install and any notices from its official distribution channel.
+
+11. TERMINATION
+Descendant may terminate the license to Descendant-owned components of Pandora Trinity after a material breach of this EULA. Termination does not remove or alter independent rights granted under third-party licenses.
+
+12. NON-WAIVABLE CONSUMER RIGHTS
+Nothing in this EULA is intended to exclude warranties, remedies, or rights that applicable law does not allow to be waived or limited.
+
+13. LICENSOR, JURISDICTION, AND CONTACT
+Pandora Trinity is developed, published, and licensed by Descendant from Mexico (United Mexican States), effective December 2026. Except where mandatory consumer law in the user's jurisdiction requires otherwise, this agreement is governed by the applicable laws of Mexico. For official support and notices, please refer to the official Pandora Trinity distribution channel and GitHub repository.
