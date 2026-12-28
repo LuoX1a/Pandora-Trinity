@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidad / Privacy Policy — Pandora Trinity (Descendant)</title>
+  <link rel="icon" type="image/png" href="./media/pandora_fox_mark.png" />
+  <style>
+    :root {
+      --bg: #0c0818;
+      --card: rgba(27, 19, 52, 0.85);
+      --border: rgba(167, 139, 250, 0.22);
+      --text: #f5f3ff;
+      --muted: #b7aed4;
+      --rose: #ff4d94;
+      --gold: #f7c948;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: radial-gradient(800px 450px at 20% 0%, rgba(255,77,148,0.14), transparent 60%), var(--bg);
+      color: var(--text); line-height: 1.7; padding: 36px 20px 72px;
+    }
+    .wrap { max-width: 880px; margin: 0 auto; }
+    header {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 16px; margin-bottom: 28px; padding-bottom: 20px; border-bottom: 1px solid var(--border);
+    }
+    .brand { display: flex; align-items: center; gap: 14px; text-decoration: none; color: var(--text); }
+    .brand img { width: 44px; height: 44px; border-radius: 50%; }
+    .brand h1 { font-size: 1.3rem; }
+    .brand span { font-size: .84rem; color: var(--muted); display: block; }
+    .tabs { display: flex; gap: 10px; }
+    .tab-btn {
+      padding: 8px 16px; border-radius: 10px; border: 1px solid var(--border);
+      background: rgba(255,255,255,0.05); color: var(--muted); font-weight: 600; cursor: pointer;
+    }
+    .tab-btn.active { background: var(--rose); border-color: var(--rose); color: #fff; }
+    .card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 18px;
+      padding: 32px; margin-bottom: 24px;
+    }
+    h2 { color: var(--gold); font-size: 1.45rem; margin-bottom: 6px; }
+    .meta { color: var(--muted); font-size: .88rem; margin-bottom: 22px; }
+    h3 { font-size: 1.05rem; color: #ffb6d5; margin: 22px 0 8px; }
+    p { color: #e9e4f8; margin-bottom: 10px; font-size: .96rem; }
+    code { background: rgba(139,92,246,0.16); padding: 2px 6px; border-radius: 5px; font-size: .88em; }
+    a { color: #ff8cbe; }
+    .hidden { display: none; }
+    footer { text-align: center; color: var(--muted); font-size: .85rem; margin-top: 28px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="./">
+        <img src="./media/pandora_fox_mark.png" alt="Pandora Trinity" />
+        <div>
+          <h1>Pandora Trinity</h1>
+          <span>Descendant (México)</span>
+        </div>
+      </a>
+      <div class="tabs">
+        <button class="tab-btn active" id="btnEs" type="button">Español</button>
+        <button class="tab-btn" id="btnEn" type="button">English</button>
+      </div>
+    </header>
+
+    <article class="card" id="secEs">
+      <h2>Aviso de Privacidad · Pandora Trinity</h2>
+      <p class="meta">Edición v1.5.4e R15 · Responsable: Descendant (México) · Vigencia: Diciembre de 2026</p>
+
+      <h3>1. Responsable y procesamiento 100 % local</h3>
+      <p>Pandora Trinity es desarrollado y publicado por <strong>Descendant</strong>, desde los Estados Unidos Mexicanos (México). El seguimiento ocular y facial ordinario se ejecuta íntegramente de manera local en tu equipo Windows: Pandora Trinity <strong>no transmite vídeo de cámaras, biometría ocular/facial ni telemetría a servidores externos del editor</strong> para su funcionamiento.</p>
+
+      <h3>2. Cámaras y red local</h3>
+      <p>Pandora descubre módulos compatibles en tu red local y recibe vídeo de ojos y boca para estimar mirada, apertura de párpados y expresiones faciales. Procesa localmente direcciones IP de red local, identificadores de módulo, orientación y parámetros de cámara. Los flujos MJPEG viajan por HTTP local sin cifrado TLS para minimizar latencia y temperatura en el módulo. Utiliza siempre una red doméstica privada de confianza y nunca abras puertos del módulo hacia Internet.</p>
+      <p>Al configurar ciertos módulos IVY compatibles por USB, la aplicación entrega únicamente al módulo las credenciales Wi-Fi que introduces para conectarlo a tu red local. En modo Trinity con Pandora OS, el descubrimiento habitual no requiere introducir contraseñas Wi-Fi en la aplicación de escritorio.</p>
+
+      <h3>3. Calibración y perfiles</h3>
+      <p>El Observatorio VR intercambia con Pandora Trinity, exclusivamente dentro de tu PC (loopback local autenticado), mediciones oculares, tiempos, pose del visor OpenXR, posiciones de objetivos y entradas de mandos para calibrar y verificar tu seguimiento. En tu equipo se guardan localmente la correspondencia cámara-ojo, referencias de apertura, ajustes de detección y perfiles de mirada para personalizar el funcionamiento.</p>
+
+      <h3>4. VRChat y otros receptores</h3>
+      <p>El envío de seguimiento real a VRChat mediante OSC local <strong>comienza desactivado por defecto en R15</strong>. Puedes autorizarlo o detenerlo en cualquier momento desde <em>Ajustes</em>. En modo Trinity, el envío ocular requiere además activar la opción del perfil con una calibración válida. La detección de parámetros de avatar lee la configuración local o las respuestas OSC de VRChat en tu equipo para guardar un mapeo local por avatar.</p>
+      <p>El simulador cuenta con un interruptor independiente para enviar datos sintéticos de prueba. El emisor del Estudio de Expresiones (PEP) tiene su propio destino configurable y requiere activarse manualmente en cada sesión. Los programas o servicios externos conectados tratan los datos que reciban bajo sus propias políticas. Desactivar el permiso en Pandora detiene de inmediato el envío futuro.</p>
+
+      <h3>5. Diagnóstico y exportaciones</h3>
+      <p>La aplicación puede registrar eventos técnicos y fallos localmente. Si utilizas el Panel de Diagnóstico para marcar manualmente un problema (<code>F8</code>), puedes elegir adjuntar una captura puntual de ojos, boca, recortes y máscaras; dicha autorización es de un solo uso y se desmarca automáticamente tras esa marca manual. Un fallo automático nunca toma fotografías. Exportar un archivo ZIP de diagnóstico o grabar CSV/JSONL en el Estudio de Expresiones guarda los archivos únicamente en tu disco local y no los envía a Descendant. Revisa siempre el contenido antes de compartir cualquier archivo con terceros o soporte.</p>
+
+      <h3>6. Conservación y control del usuario</h3>
+      <p>Tus ajustes, respaldos, perfiles y registros con rotación permanecen en tu equipo bajo tu control. La carpeta habitual de datos en Windows es <code>%LOCALAPPDATA%\Pandora</code>, las trazas locales del Observatorio se guardan en <code>%LOCALAPPDATA%\PandorasWave\observatorio</code> y los paquetes ZIP de diagnóstico se crean en <code>Documents\PandoraDiagnostics</code> dentro de tu carpeta de usuario.</p>
+      <p>Si activas el modo de bandeja del sistema, cerrar la ventana principal puede mantener activo el seguimiento en segundo plano; elige <em>Salir</em> desde la bandeja para detener cámaras y OSC por completo. Con la aplicación cerrada, puedes inspeccionar o eliminar en cualquier momento tus carpetas locales de perfiles, registros y exportaciones.</p>
+
+      <h3>7. Derechos ARCO, contacto y actualizaciones</h3>
+      <p>Conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP) de México y demás legislación aplicable, en el supuesto excepcional de que decidas enviar voluntariamente archivos de diagnóstico o consultas a soporte, Descendant los utilizará exclusivamente para diagnosticar y resolver tu solicitud y los eliminará una vez atendida o cuando lo solicites. Puedes ejercer tus derechos de Acceso, Rectificación, Cancelación y Oposición (ARCO), revocar tu consentimiento o consultar cambios a este aviso a través de los canales oficiales en <a href="https://github.com/LuoX1a/Pandora-Trinity" target="_blank" rel="noopener">github.com/LuoX1a/Pandora-Trinity</a> (Issues y <a href="https://github.com/LuoX1a/Pandora-Trinity/security" target="_blank" rel="noopener">Security Advisories</a>).</p>
+    </article>
+
+    <article class="card hidden" id="secEn">
+      <h2>Privacy Notice · Pandora Trinity</h2>
+      <p class="meta">Edition v1.5.4e R15 · Controller: Descendant (Mexico) · Effective: December 2026</p>
+
+      <h3>1. Controller and 100% local processing</h3>
+      <p>Pandora Trinity is developed and published by <strong>Descendant</strong> from Mexico (United Mexican States). Ordinary eye and facial tracking runs entirely locally on your Windows computer: Pandora Trinity <strong>does not transmit camera video, ocular/facial biometric profiles, or telemetry to external publisher servers</strong> to operate.</p>
+
+      <h3>2. Cameras and local network</h3>
+      <p>Pandora discovers compatible modules on your local network and receives eye and mouth video to estimate gaze, eyelid opening, and facial expressions. It locally processes LAN IP addresses, module identifiers, orientation, and camera parameters. MJPEG streams travel over unencrypted local HTTP to minimize latency and heat on the module. Always use a trusted private home network and never expose module ports to the Internet.</p>
+      <p>When configuring certain compatible IVY modules over USB, the app sends the Wi-Fi credentials you enter directly to the module solely to connect it to your local network. In Trinity mode with Pandora OS, normal discovery does not require entering Wi-Fi passwords in the desktop application.</p>
+
+      <h3>3. Calibration and profiles</h3>
+      <p>The VR Observatory exchanges eye measurements, timestamps, OpenXR headset poses, target positions, and controller inputs with Pandora Trinity exclusively inside your PC over authenticated local loopback to calibrate and verify tracking. Camera-to-eye assignments, openness references, detection settings, and gaze profiles are stored locally on your machine to personalize operation.</p>
+
+      <h3>4. VRChat and other receivers</h3>
+      <p>Sending live tracking to VRChat via local OSC <strong>starts disabled by default in R15</strong>. You can enable or stop it at any time in <em>Settings</em>. In Trinity mode, eye output additionally requires enabling the profile switch with a valid calibration. Avatar parameter discovery reads local VRChat OSC configuration or local OSC responses on your machine to save a local per-avatar mapping.</p>
+      <p>Simulation includes a separate switch for sending synthetic test data. The Expression Studio publisher (PEP) has its own configurable destination and must be manually enabled in each session. Connected external applications handle any received data under their own policies. Disabling permission in Pandora immediately stops future transmission.</p>
+
+      <h3>5. Diagnostics and exports</h3>
+      <p>The application can record technical activity and error logs locally. If you use the Diagnostic Panel to manually mark an issue (<code>F8</code>), you may choose to attach a single snapshot of eyes, mouth, crops, and masks; this opt-in applies strictly to one manual marker and automatically resets afterward. Automatic error handlers never capture photos. Exporting a diagnostic ZIP or recording CSV/JSONL in Expression Studio saves files solely to your local disk and never transmits them to Descendant. Always inspect exports before sharing any file with third parties or support.</p>
+
+      <h3>6. Retention and user control</h3>
+      <p>Your settings, backups, profiles, and rotating logs remain on your computer under your control. Desktop data is typically stored in <code>%LOCALAPPDATA%\Pandora</code>, local Observatory traces in <code>%LOCALAPPDATA%\PandorasWave\observatorio</code>, and diagnostic ZIP archives in <code>Documents\PandoraDiagnostics</code> under your user folder.</p>
+      <p>With system tray mode active, closing the main window may keep background tracking running; select <em>Quit</em> from the tray icon to completely stop cameras and OSC. With the application closed, you may inspect or delete your local profile, log, and export folders at any time.</p>
+
+      <h3>7. Privacy rights (ARCO), contact, and updates</h3>
+      <p>In accordance with Mexico's Federal Law on Protection of Personal Data Held by Private Parties (LFPDPPP) and other applicable privacy laws, in the exceptional event that you voluntarily submit diagnostic archives or inquiries to support, Descendant uses them solely to diagnose and resolve your request and deletes them once resolved or upon your request. You may exercise applicable rights of Access, Rectification, Cancellation, and Objection (ARCO), withdraw consent, or check updates to this notice through the official channels at <a href="https://github.com/LuoX1a/Pandora-Trinity" target="_blank" rel="noopener">github.com/LuoX1a/Pandora-Trinity</a> (Issues and <a href="https://github.com/LuoX1a/Pandora-Trinity/security" target="_blank" rel="noopener">Security Advisories</a>).</p>
+    </article>
+
+    <footer>
+      <a href="./">← Volver a Pandora Trinity</a> · <a href="https://github.com/LuoX1a/Pandora-Trinity">GitHub Repository</a>
+    </footer>
+  </div>
+
+  <script>
+    const btnEs = document.getElementById('btnEs');
+    const btnEn = document.getElementById('btnEn');
+    const secEs = document.getElementById('secEs');
+    const secEn = document.getElementById('secEn');
+    const show = (lang) => {
+      const isEs = lang === 'es';
+      btnEs.classList.toggle('active', isEs);
+      btnEn.classList.toggle('active', !isEs);
+      secEs.classList.toggle('hidden', !isEs);
+      secEn.classList.toggle('hidden', isEs);
+      document.documentElement.lang = lang;
+    };
+    btnEs.onclick = () => show('es');
+    btnEn.onclick = () => show('en');
+    if (location.hash === '#en' || (navigator.language && !navigator.language.toLowerCase().startsWith('es'))) {
+      show('en');
+    }
+  </script>
+</body>
+</html>
